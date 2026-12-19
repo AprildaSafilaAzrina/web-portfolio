@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Design Tokens — Y2K Portfolio (Aprilda Safila Azrina)
+   ========================================================================== */
+
+:root {
+  /* Core Y2K Color Palette */
+  --color-sky: #5CA0FF;
+  --color-sky-soft: #B8D9FF;
+  --color-pale-ice: #F3F8FF;
+  --color-lime-glow: #C8F34A;
+  --color-lime-ribbon: #29D36B;
+  --color-lime-pill: #DDF77E;
+  --color-lemon-soft: #FAF69E;
+  --color-pink: #F2B6EA;
+  --color-pink-soft: #FCE6F8;
+  --color-ink: #1F242D;
+  --color-white: #FFFFFF;
+
+  /* Borders & Shadows */
+  --border-width: 1.5px;
+  --border-ink: var(--border-width) solid var(--color-ink);
+  --shadow-pill: 0 3px 0 var(--color-ink);
+  --shadow-tile: 2px 3px 0 var(--color-ink);
+  --shadow-card: -6px 7px 0 var(--color-sky-soft), 7px 8px 0 var(--color-ink);
+
+  /* Typography */
+  --font-display: 'Bagel Fat One', cursive, sans-serif;
+  --font-serif: 'Fraunces', 'Instrument Serif', Georgia, serif;
+  --font-pixel: 'Silkscreen', monospace;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Layout */
+  --radius-pill: 999px;
+  --radius-card: 20px;
+  --radius-tile: 14px;
+  --container-max: 1040px;
+  --space-gutter: clamp(1rem, 3.5vw, 2.25rem);
+
+  /* Motion */
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-reveal: 520ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background-color: var(--color-pale-ice);
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+figure {
+  margin: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2.5px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

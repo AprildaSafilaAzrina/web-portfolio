@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="qTitle qDesc">
+  <title id="qTitle">Ilustrasi Dekoratif Quote Interlude</title>
+  <desc id="qDesc">Ilustrasi pastel Y2K bergaya kreatif untuk bagian Quote Interlude.</desc>
+  <defs>
+    <linearGradient id="qSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8D9FF"/>
+      <stop offset="55%" stop-color="#FCE6F8"/>
+      <stop offset="100%" stop-color="#DDF77E"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#qSky)"/>
+  <!-- Retro camera / creative workspace illustration -->
+  <rect x="64" y="96" width="192" height="126" rx="22" fill="#FFFFFF" stroke="#1F242D" stroke-width="2"/>
+  <rect x="116" y="74" width="88" height="26" rx="10" fill="#DDF77E" stroke="#1F242D" stroke-width="2"/>
+  <circle cx="160" cy="159" r="42" fill="#B8D9FF" stroke="#1F242D" stroke-width="2"/>
+  <circle cx="160" cy="159" r="24" fill="#F2B6EA" stroke="#1F242D" stroke-width="2"/>
+  <circle cx="151" cy="150" r="7" fill="#FFFFFF"/>
+  <circle cx="226" cy="122" r="9" fill="#C8F34A" stroke="#1F242D" stroke-width="1.5"/>
+  <!-- Sparkles -->
+  <path d="M 46 72 Q 52 72 54 58 Q 56 72 62 72 Q 56 72 54 86 Q 52 72 46 72 Z" fill="#C8F34A" stroke="#1F242D" stroke-width="1.4"/>
+  <path d="M 254 244 Q 262 244 265 228 Q 268 244 276 244 Q 268 244 265 260 Q 262 244 254 244 Z" fill="#FFFFFF" stroke="#1F242D" stroke-width="1.4"/>
+  <text x="160" y="274" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#1F242D">CREATE · BUILD · LEARN</text>
+</svg>

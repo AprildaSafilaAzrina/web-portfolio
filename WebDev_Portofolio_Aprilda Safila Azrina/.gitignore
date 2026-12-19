@@ -1,0 +1,15 @@
+# Sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Kredensial (jika suatu saat ditambahkan)
+.env
+.env.*
+
+# Berkas pengumpulan (tidak perlu masuk repository)
+github.txt
+deployment.txt
+PenggunaanAi.txt
+ScreenshotPenggunaanAgents/

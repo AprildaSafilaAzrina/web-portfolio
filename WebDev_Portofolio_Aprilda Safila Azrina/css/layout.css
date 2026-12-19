@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Layout & Multi-Band Sky Canvas
+   ========================================================================== */
+
+.page-canvas {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+  background: var(--color-pale-ice);
+}
+
+.container {
+  width: min(var(--container-max), 100% - (var(--space-gutter) * 2));
+  margin-inline: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* Continuous gradient bands inspired by Y2K sky-to-ice composition */
+.band {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.band--hero {
+  padding-top: clamp(4.5rem, 9vw, 7rem);
+  padding-bottom: clamp(3rem, 6vw, 4.75rem);
+  background: linear-gradient(
+    180deg,
+    var(--color-sky) 0%,
+    var(--color-sky-soft) 24%,
+    var(--color-white) 58%,
+    var(--color-white) 78%,
+    var(--color-sky-soft) 100%
+  );
+}
+
+.band--about {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+  padding-bottom: clamp(4.5rem, 8vw, 6.5rem);
+  background: linear-gradient(
+    180deg,
+    var(--color-sky-soft) 0%,
+    var(--color-sky) 22%,
+    #4E94FA 68%,
+    var(--color-sky) 100%
+  );
+}
+
+.band--resume {
+  padding-top: clamp(2.5rem, 5vw, 4.25rem);
+  padding-bottom: clamp(4rem, 7vw, 5.75rem);
+  background:
+    radial-gradient(ellipse 75% 42% at 50% 42%, rgba(243, 248, 255, 0.58) 0%, rgba(184, 217, 255, 0.16) 58%, transparent 100%),
+    linear-gradient(
+      180deg,
+      var(--color-sky) 0%,
+      #6AA9FF 48%,
+      var(--color-sky) 100%
+    );
+}
+
+.band--toc {
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+  background: linear-gradient(
+    180deg,
+    var(--color-sky) 0%,
+    var(--color-sky-soft) 24%,
+    var(--color-pale-ice) 58%,
+    var(--color-white) 100%
+  );
+}
+
+/* Soft neon-lime glow divider + crisp horizontal ribbon */
+.lime-ribbon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: clamp(18px, 2.4vw, 26px);
+  background: linear-gradient(
+    90deg,
+    var(--color-lime-ribbon) 0%,
+    var(--color-lime-glow) 50%,
+    var(--color-lime-ribbon) 100%
+  );
+  box-shadow: 0 0 22px 6px rgba(200, 243, 74, 0.55);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.lime-ribbon--hero {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lime-ribbon--toc {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Tahap 2: Filter & Showcase Bands */
+.band--filter {
+  padding: clamp(1.5rem, 3vw, 2.25rem) 0;
+  background: linear-gradient(
+    180deg,
+    var(--color-white) 0%,
+    var(--color-pale-ice) 45%,
+    var(--color-sky-soft) 100%
+  );
+  border-top: 1.5px solid rgba(31, 36, 45, 0.12);
+}
+
+.band--showcase-item {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+  background: linear-gradient(
+    180deg,
+    var(--color-sky) 0%,
+    var(--color-sky-soft) 24%,
+    var(--color-pale-ice) 52%,
+    var(--color-sky-soft) 78%,
+    var(--color-sky) 100%
+  );
+  padding-bottom: clamp(2.75rem, 5.5vw, 4.25rem);
+}
+
+.band--showcase-item[hidden] {
+  display: none;
+}
+
+.lime-ribbon--showcase {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Tahap 3: Quote Interlude, Documentation Banner & Footer Closing */
+.band--quote {
+  position: relative;
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0 clamp(4rem, 7.5vw, 5.75rem);
+  background:
+    radial-gradient(ellipse 68% 48% at 50% 50%, rgba(255, 255, 255, 0.72) 0%, rgba(243, 248, 255, 0.3) 58%, transparent 100%),
+    linear-gradient(
+      180deg,
+      var(--color-sky) 0%,
+      var(--color-sky-soft) 36%,
+      var(--color-sky-soft) 64%,
+      var(--color-sky) 100%
+    );
+}
+
+.band--quote[hidden] {
+  display: none;
+}
+
+.lime-glow-divider {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16px;
+  background: linear-gradient(
+    90deg,
+    var(--color-lime-ribbon) 0%,
+    var(--color-lime-glow) 50%,
+    var(--color-lime-ribbon) 100%
+  );
+  box-shadow: 0 0 22px 6px rgba(200, 243, 74, 0.52);
+  pointer-events: none;
+}
+
+.band--documentation {
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  background: linear-gradient(
+    180deg,
+    var(--color-sky) 0%,
+    var(--color-sky-soft) 28%,
+    var(--color-pale-ice) 58%,
+    var(--color-sky-soft) 84%,
+    var(--color-sky) 100%
+  );
+}
+
+.band--footer-closing {
+  padding-top: clamp(3rem, 6vw, 4.75rem);
+  padding-bottom: clamp(2.5rem, 5vw, 3.75rem);
+  background: linear-gradient(
+    180deg,
+    var(--color-sky) 0%,
+    var(--color-sky-soft) 34%,
+    var(--color-pale-ice) 72%,
+    var(--color-white) 100%
+  );
+}
+
+/* Decorative SVG layer */
+.decor-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.decor-item {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Scroll reveal helper (progressive enhancement) */
+.reveal-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity var(--duration-reveal) var(--ease-snappy),
+    transform var(--duration-reveal) var(--ease-snappy);
+}
+
+.reveal-ready [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
